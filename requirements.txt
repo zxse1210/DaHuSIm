@@ -1,0 +1,9 @@
+certifi==2026.11.20
+charset-normalizer==3.5.3
+colorzero==2.0
+gpiod==2.6.0
+gpiozero==2.0.1.post3
+idna==3.22
+requests==2.34.2
+setuptools==84.2.1
+urllib3==2.8.1
