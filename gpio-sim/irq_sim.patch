@@ -1,0 +1,11 @@
+--- a/irq_sim.c
++++ b/irq_sim.c
+@@ -138,7 +138,7 @@
+ 				       work_ctx->irq_count, offset);
+ 		clear_bit(offset, work_ctx->pending);
+ 		irqnum = irq_find_mapping(work_ctx->domain, offset);
+-		handle_simple_irq(irq_to_desc(irqnum));
++		generic_handle_irq(irqnum);
+ 	}
+ }
+ 

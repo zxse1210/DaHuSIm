@@ -1,3 +1,17 @@
 .venv/
 __pycache__/
 *.pyc
+
+# GPIO kernel module
+gpio-sim/*.o
+gpio-sim/*.ko
+gpio-sim/*.mod
+gpio-sim/*.mod.c
+gpio-sim/.*.cmd
+gpio-sim/.*.d
+gpio-sim/Module.symvers
+gpio-sim/modules.order
+gpio-sim/gpio-sim.c
+gpio-sim/irq_sim.c
+gpio-sim/*.log
+gpio-sim/*.bak
