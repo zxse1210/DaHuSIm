@@ -34,6 +34,16 @@ fi
 DEV_NAME=$(sudo cat "$DEVICE/dev_name")
 CHIP=$(sudo cat "$BANK/chip_name")
 
+# Настройка прав доступа к GPIO
+GROUP=$(id -gn)
+PULL="/sys/devices/platform/$DEV_NAME/$CHIP/sim_gpio17/pull"
+
+sudo chgrp "$GROUP" "/dev/$CHIP"
+sudo chmod g+rw "/dev/$CHIP"
+
+sudo chgrp "$GROUP" "$PULL"
+sudo chmod g+rw "$PULL"
+
 echo pull-up | sudo tee \
     "/sys/devices/platform/$DEV_NAME/$CHIP/sim_gpio17/pull" \
     > /dev/null
