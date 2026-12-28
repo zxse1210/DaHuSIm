@@ -7,7 +7,7 @@ PULL = Path(
 )
 
 root = tk.Tk()
-root.title("SmartDesk — GPIO 17")
+root.title("DaHuSIm — эмулятор кнопки")
 root.geometry("400x300")
 root.configure(bg="#202124")
 
