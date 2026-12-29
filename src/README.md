@@ -34,6 +34,13 @@ python src/demo.py
 source .venv/bin/activate
 python src/button.py
 ```
+---
+Или одним скриптом:
+
+```bash
+source .venv/bin/activate
+python src/run.py
+```
 
 ## Управление
 
@@ -79,7 +86,7 @@ check_gpio()
 |---|---|---|
 | chip | /dev/gpiochip0 | GPIO-контроллер |
 | button | 17 | Номер линии |
-| hold_time | 1.0 | Порог удержания в секундах |
+| hold_time | 0.5 | Порог удержания в секундах |
 | on_short | Обязательный | Короткое нажатие |
 | on_long | Обязательный | Длинное нажатие |
 
