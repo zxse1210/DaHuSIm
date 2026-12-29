@@ -17,5 +17,5 @@
 
 ---
 
-[Эмуляция GPIO](./gpio-sim/README.md)
-[Инструкция по запуску](./src/README.md)
+- [Эмуляция GPIO](./gpio-sim/README.md)
+- [Инструкция по запуску](./src/README.md)
